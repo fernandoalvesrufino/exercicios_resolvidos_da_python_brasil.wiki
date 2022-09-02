@@ -1,0 +1,1 @@
+Bem vindo ao meu repositório de resolução dos exercícios da Python Brasil.
